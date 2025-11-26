@@ -1,0 +1,364 @@
+
+body { /*Código para todo el body*/
+    background-color: #1c1c1c;
+    color: white;
+    line-height: 1.4;
+}
+
+/*Página Principal*/
+.hero {
+    height: 85vh;
+    background-image: url("/Proyecto/imagenes/portada.png");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero::before {/*Aquí pongo la sombra de la imagen de fondo*/
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55); 
+}
+
+.hero-contenido { /*El contenido está centrado, grande y tiene colores que lo resaltan*/
+    position: relative;
+    text-align: center;
+    color: white;
+}
+
+.hero h1 {/*Para el Título principal*/
+    font-size: 55px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    color: #ff4d94;
+}
+
+.hero p {/*Para el párrafo de la frase*/
+    font-size: 100px;
+    margin-bottom: 25px;
+}
+
+.btn-hero {/*Para el Botón que lleva al menú desde el centro*/
+    background: #B30059;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 20px;
+    transition: 0.3s ease;
+    border: 2px solid #ff4d94;
+}
+
+.btn-hero:hover {
+    background: #ff4d94;
+    transform: scale(1.05);
+}
+
+
+/* Header y Menú */
+header {
+    background-color: #111;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 3px solid #B30059;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+header img {
+    width: 80px;                 
+    height: 80px;                
+    object-fit: cover;          
+    border-radius: 50%;          
+    border: 3px solid #B30059;   
+    box-shadow: 0 0 10px #B30059; 
+    }
+
+header div {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav ul {/*El diseño de navegador*/
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    transition: 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #B30059;
+}
+
+
+
+/* Contenido */
+.pagina-categoria {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.pagina-categoria h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+    letter-spacing: 2px;
+}
+
+
+
+/*Subtítulos*/
+.subtitulo {
+    font-size: 26px;
+    margin-top: 50px;
+    margin-bottom: 15px;
+    color: #ff4d94;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+
+
+/* Platillos */
+.contenedor-platillos {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+
+
+/* Tarjeta del Platillo*/
+.platillo {
+    width: 200px;
+    text-align: center;
+}
+
+.platillo img {
+    width: 200px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 3px solid #B30059;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.platillo img:hover {
+    transform: scale(1.07);
+    box-shadow: 0 0 15px #B30059;
+}
+
+.platillo span {
+    display: block;
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+/*Precio*/
+.precio {
+    color: #ff4d94;
+    font-weight: bold;
+    margin-top: 5px;
+    display: block;
+    font-size: 30px;
+}
+
+/*Tamaños*/
+.tamanos {
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+    font-size: 25px;
+    color: #ddd;
+}
+
+.tamanos li::before {
+    content: "• ";
+    color: #ff4d94;
+}
+
+
+
+/*Menú Principal*/
+section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+    letter-spacing: 2px;
+    color: #ff4d94;
+    text-transform: uppercase;
+}
+
+/* Contenedor de las categorías del menú */
+section div {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+/* Tarjetas del menú */
+section div a {
+    display: flex;
+    flex-direction: column;
+    width: 230px;
+    text-align: center;
+    text-decoration: none;
+    color: white;
+    transition: 0.3s ease;
+}
+
+/* Imágenes del menú principal */
+section div a img {
+    width: 230px;
+    height: 180px;
+    border-radius: 15px;
+    object-fit: cover;
+    border: 3px solid #B30059;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover */
+section div a img:hover {
+    transform: scale(1.07);
+    box-shadow: 0 0 15px #B30059;
+}
+
+section div a span {
+    margin-top: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+/*Paquetes*/
+.paquete {
+    background: #ffffff;
+    padding: 25px;
+    margin: 25px auto;
+    border-radius: 20px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+    width: 85%;
+    max-width: 900px;
+    color: #000;
+}
+
+.paquete-contenido {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 20px;
+}
+
+.paquete img {
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+}
+
+/*Listas de lo que contienen los paquetes*/
+.paquete-lista {
+    list-style: none;
+    padding: 0;
+    font-size: 1.2rem;
+    text-align: left;
+}
+
+.paquete-lista li {
+    margin-bottom: 10px;
+    padding-left: 10px;
+    position: relative;
+}
+
+.paquete-lista li::before {
+    content: "•";
+    color: #d04f57;
+    font-weight: bold;
+    margin-right: 8px;
+}
+
+/*Promociones*/
+.descripcion-promo {
+    font-size: 10rem;
+    text-align: left;
+    line-height: 1.5;
+}
+
+/*Galería*/
+.galeria-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.galeria-grid img {
+    width: 250px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 3px solid #B30059;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.galeria-grid img:hover {
+    transform: scale(1.07);
+    box-shadow: 0 0 15px #B30059;
+}
+
+/*Pie de Página*/
+footer {
+    background-color: #1a1a1a;
+    padding: 30px 0;
+    margin-top: 50px;
+    text-align: center;
+    color: #fff;
+}
+
+.footer-contenido p {
+    margin: 8px 0;
+    font-size: 16px;
+}
+
+.footer-links {
+    margin: 15px 0;
+}
+
+.footer-links a {
+    color: #ff4d94;
+    text-decoration: none;
+    margin: 0 12px;
+    font-size: 17px;
+    transition: 0.2s;
+}
+
+.footer-links a:hover {
+    color: white;
+    text-shadow: 0 0 8px #ff4d94;
+}
+
+.footer-extra {
+    font-size: 14px;
+    color: #ccc;
+}
